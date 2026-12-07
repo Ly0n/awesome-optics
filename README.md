@@ -54,6 +54,7 @@ A collection of online resources related to optics and optical engineering.
 - [PUMA Analyzer](https://github.com/ameenalzubi0-bit/puma-analyzer-releases) - A Windows desktop application that estimates thin-film thickness and optical constants (n, k) from a measured transmission spectrum, using a physics-based transmittance model and a compiled nonlinear-optimization engine.
 - [Optaller](https://github.com/FixAndFocus/optaller) - A desktop program (Windows, macOS) for designing and analysing photo and cinema lenses, built on Optiland and RayOptics: anamorphics in two axes, cross-validation between engines, ghosts, focus breathing, rehousing and workshop tools. Free for private individuals; not open source.
 - [optics-agent-skills](https://github.com/laweit-lxy/optics-agent-skills) - Open-source AI agent skills (Claude Code, Codex, MCP) for sequential lens analysis with Optiland, independent cross-checks with RayOptics, and step-by-step diagnosis when the two engines disagree.
+- [OS Optics](https://github.com/JunLin615/os-optics) - Open-source (MIT) Python optical design and 3D physical simulation engine for sequential imaging lenses, non-sequential free-space/quantum optical benches, and coding-agent workflows.
 
 
 ### Interferometry
