@@ -23,6 +23,7 @@ A collection of online resources related to optics and optical engineering.
 - [Cree](https://www.cree.com/) - An American manufacturer and marketer of lighting-class LEDs, lighting products, and products for power and radio frequency applications.
 - [Luminus](https://www.luminus.com/) - Over the last several years, having successfully addressed technology challenges, Luminus has been working with lighting designers to make sure that our LED technology can replace CDM, halogen and other conventional technologies without sacrificing color quality, center beam punch, sparkle, and dimming capability and quality.
 - [ZYGO](https://www.zygo.com/) - Your worldwide supplier of optical metrology instruments, high precision optical components, and complex electro-optical system design and manufacturing services.
+- [Omni Wavelength](https://omniwavelength.com/en/lasers) - Manufacturer of configurable fiber-coupled lasers (405–2400 nm), sub-10 kHz narrow-linewidth single-frequency lasers, ultrafast fiber lasers, and ASE broadband light sources.
 
 ### Detectors
 - [PCO](https://www.pco.de/) - A leading specialist and innovator in digital imaging used in scientific and industrial applications such as life and physical science, high-speed imaging and machine vision.
@@ -54,6 +55,7 @@ A collection of online resources related to optics and optical engineering.
 - [PUMA Analyzer](https://github.com/ameenalzubi0-bit/puma-analyzer-releases) - A Windows desktop application that estimates thin-film thickness and optical constants (n, k) from a measured transmission spectrum, using a physics-based transmittance model and a compiled nonlinear-optimization engine.
 - [Optaller](https://github.com/FixAndFocus/optaller) - A desktop program (Windows, macOS) for designing and analysing photo and cinema lenses, built on Optiland and RayOptics: anamorphics in two axes, cross-validation between engines, ghosts, focus breathing, rehousing and workshop tools. Free for private individuals; not open source.
 - [optics-agent-skills](https://github.com/laweit-lxy/optics-agent-skills) - Open-source AI agent skills (Claude Code, Codex, MCP) for sequential lens analysis with Optiland, independent cross-checks with RayOptics, and step-by-step diagnosis when the two engines disagree.
+- [photonics-engineering-tools](https://github.com/omniwavelength/photonics-engineering-tools) - Open-source Python optical engineering formulas (pulsed peak power, linewidth/coherence, dBm link budget), RS232/SCPI laser control examples, and free browser-based laser calculators.
 - [OS Optics](https://github.com/JunLin615/os-optics) - Open-source (MIT) Python optical design and 3D physical simulation engine for sequential imaging lenses, non-sequential free-space/quantum optical benches, and coding-agent workflows.
 - [Fiber tether calculators](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools) - Open-source (MIT) browser and Node.js tools for a fiber optic link to a robot or ROV: transceiver matching, plug types, and checking OTDR or power meter readings.
 
