@@ -59,6 +59,7 @@ A collection of online resources related to optics and optical engineering.
 - [photonics-engineering-tools](https://github.com/omniwavelength/photonics-engineering-tools) - Open-source Python optical engineering formulas (pulsed peak power, linewidth/coherence, dBm link budget), RS232/SCPI laser control examples, and free browser-based laser calculators.
 - [OS Optics](https://github.com/JunLin615/os-optics) - Open-source (MIT) Python optical design and 3D physical simulation engine for sequential imaging lenses, non-sequential free-space/quantum optical benches, and coding-agent workflows.
 - [Fiber tether calculators](https://github.com/zbl1998-sdjn/rov-fiber-tether-tools) - Open-source (MIT) browser and Node.js tools for a fiber optic link to a robot or ROV: transceiver matching, plug types, and checking OTDR or power meter readings.
+- [OptoMech](https://github.com/e-yzc/OptoMech) - Open-source Python software for free-space optical design and optimization. It supports non-sequential 3D ray tracing, Gaussian beam propagation, beam clipping analysis and STEP export of optomechanical assemblies.
 
 
 ### Interferometry
