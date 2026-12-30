@@ -46,6 +46,7 @@ A collection of online resources related to optics and optical engineering.
 - [Inkscape-raytracing](https://github.com/damienBloch/inkscape-raytracing) - An extension for Inkscape that makes it easier to draw optical diagrams.
 - [ComponentLibrary](http://www.gwoptics.org/ComponentLibrary/) - A free, open collection of images for drawing diagrams related to laser optics, including many optics but also electronic components.
 - [Meep](https://github.com/NanoComp/meep) - A free and open-source software package for electromagnetics simulation via the finite-difference time-domain (FDTD) method spanning a broad range of applications.
+- [Wavecut](https://github.com/luyan3/wavecut) - Browser-based 2D FDTD simulator for integrated optics. Move two flux probes across a waveguide, directional coupler or microring and export their time traces.
 - [RayTracing](https://github.com/DCC-Lab/RayTracing) - Aims to provide a simple ray tracing module for calculating various properties of optical paths (object, image, aperture stops, field stops).
 - [MPB](https://github.com/NanoComp/mpb) - A free and open-source software package for computing electromagnetic band structures and modes.
 - [RayOpt](https://github.com/quartiq/rayopt) - Optics design (lenses, cavities, gaussian optics, lasers). Geometric, paraxial, and gaussian ray tracing.
