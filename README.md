@@ -43,6 +43,7 @@ A collection of online resources related to optics and optical engineering.
 - [Prysm](https://github.com/brandondube/prysm) - Integrated modeling, phase retrieval, segmented systems, polynomials and fitting, sequential raytracing.
 - [pyOpTools](https://github.com/cihologramas/pyoptools/) - A set of python modules that allow to simulate the behavior of optical systems
 - [PyZDDE](https://github.com/xzos/PyZDDE) - Python Zemax Dynamic Data Exchange.
+- [Laserearth Optics Tools](https://github.com/lenotree2-debug/laserearth-optics-tools) - Zero-dependency Python CLI utilities for line laser fan-angle geometry, angular beam drift conversion, and IEC 60825-1 visible laser safety checks.
 - [Inkscape-raytracing](https://github.com/damienBloch/inkscape-raytracing) - An extension for Inkscape that makes it easier to draw optical diagrams.
 - [ComponentLibrary](http://www.gwoptics.org/ComponentLibrary/) - A free, open collection of images for drawing diagrams related to laser optics, including many optics but also electronic components.
 - [Meep](https://github.com/NanoComp/meep) - A free and open-source software package for electromagnetics simulation via the finite-difference time-domain (FDTD) method spanning a broad range of applications.
